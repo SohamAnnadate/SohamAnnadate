@@ -84,12 +84,6 @@ My day-wise Python learning, with exercises.
 
 [Explore Python →](https://github.com/SohamAnnadate/Python)
 
-### ◈ More from my repositories
-- [OOP lab assignments](https://github.com/SohamAnnadate/oop-assignment-college) in Java
-- [DSA lab assignments](https://github.com/SohamAnnadate/dsa-assignment-college) in C++
-- [JavaScript practice](https://github.com/SohamAnnadate/js-soham-online) from the Chai aur Code series
-- [ShopEase](https://github.com/SohamAnnadate/Shopease-seo), a demo website
-
 ## 📊 My GitHub corner
 
 <div align="center">
