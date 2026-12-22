@@ -1,65 +1,112 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Soham Santosh Annadate</h1>
-
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sohamannadate&theme=github-dark&mode=dark" alt="sohamannadate's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=sohamannadate&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sohamannadate's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sohamannadate&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sohamannadate&theme=github-dark&mode=dark" alt="Soham Santosh Annadate's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sohamannadate&theme=github-dark&mode=dark" alt="sohamannadate's Activity Graph" />
-</p>
-
-
-
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=sohamannadate&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sohamannadate&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=sohamannadate&theme=github-dark&mode=dark" />
-</picture>
-
-
+<!--
+  Soham Santosh Annadate | GitHub Profile README
+  Theme: Midnight / Electric Blue
+-->
 
 <div align="center">
-  <!---->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:312E81,100:0EA5E9&height=200&section=header&text=Soham%20Annadate&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Building%20skills%2C%20one%20commit%20at%20a%20time.&descSize=16&descAlignY=60" width="100%" alt="Soham Annadate banner"/>
+
+  <h3>IT Student · Java & DSA Learner · NMIET '28</h3>
+
+  <p>
+    <a href="https://github.com/SohamAnnadate">
+      <img src="https://img.shields.io/badge/GitHub-SohamAnnadate-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    </a>
+    <img src="https://img.shields.io/badge/Focus-Java%20%26%20DSA-2563EB?style=for-the-badge" alt="Java and DSA"/>
+    <img src="https://img.shields.io/badge/Always-Learning-7C3AED?style=for-the-badge" alt="Always learning"/>
+  </p>
+
+  <br/>
+
+  *Learning the fundamentals by writing code and practising regularly.*
 </div>
 
-<p align="center"><sub>Soham Santosh Annadate </p>
+---
+
+## `$ whoami`
+
+I'm **Soham Santosh Annadate**, a B.E. Information Technology student (class of 2028) at Nutan Maharashtra Institute of Engineering & Technology, Talegaon, Pune.
+
+I'm currently building my skills in **Java and Data Structures & Algorithms**, while also practising Python and JavaScript.
+
+```text
+Currently learning    →  Java & DSA
+Practising            →  Problem-solving, one program at a time
+Exploring             →  Python, JavaScript & web development
+Studying              →  Information Technology at NMIET
+```
+
+## ⚡ Current focus
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>01 · Problem solving</h3>
+      DSA problems in Java, starting with arrays and strings.
+    </td>
+    <td width="50%">
+      <h3>02 · Java fundamentals</h3>
+      Conditional statements, functions and core programming logic.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>03 · Python</h3>
+      Day-by-day practice with problem sets.
+    </td>
+    <td width="50%">
+      <h3>04 · Web basics</h3>
+      HTML, CSS and JavaScript through practice projects.
+    </td>
+  </tr>
+</table>
+
+## 🛠️ My toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css,git,github,vscode&perline=5" alt="Java, Python, C++, JavaScript, HTML, CSS, Git, GitHub and VS Code"/>
+</p>
+
+## 🚀 Things I'm working on
+
+### ◈ DSA in Java
+Data-structure and algorithm problems with solutions.
+
+[Explore DSA_Java →](https://github.com/SohamAnnadate/DSA_Java)
+
+### ◈ Java Prep
+Practice programs covering conditionals and functions.
+
+[Explore Java_Prep →](https://github.com/SohamAnnadate/Java_Prep)
+
+### ◈ Python practice
+My day-wise Python learning, with exercises.
+
+[Explore Python →](https://github.com/SohamAnnadate/Python)
+
+### ◈ More from my repositories
+- [OOP lab assignments](https://github.com/SohamAnnadate/oop-assignment-college) in Java
+- [DSA lab assignments](https://github.com/SohamAnnadate/dsa-assignment-college) in C++
+- [JavaScript practice](https://github.com/SohamAnnadate/js-soham-online) from the Chai aur Code series
+- [ShopEase](https://github.com/SohamAnnadate/Shopease-seo), a demo website
+
+## 📊 My GitHub corner
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SohamAnnadate&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohamAnnadate&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=SohamAnnadate&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</div>
+
+## 🧭 How I'm learning
+
+**Understand the problem. Write the code. Test it. Improve it.**
+
+---
+
+<div align="center">
+  <h3>Thanks for stopping by! 👋</h3>
+  <p>Always learning. Always building. Always curious.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:312E81,100:101828&height=100&section=footer" width="100%" alt="Decorative footer"/>
+</div>
